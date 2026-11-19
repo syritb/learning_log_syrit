@@ -1,0 +1,9 @@
+.vscode/
+djangovenv/
+.venv/
+venv
+*.pyc
+.env
+db.sqlite3
+staticfiles/
+.DS_Store
