@@ -6,7 +6,7 @@ from django.http import Http404
 
 # Create your views here.
 def index(request):
-    return render(request, 'MainApp/index.html')
+    return render(request, 'mainapp/index.html')
 
 @login_required
 def topics(request):
